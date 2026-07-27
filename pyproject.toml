@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cta-membranous-septum"
+version = "0.1.0"
+description = "Conservative NCC-to-myocardium candidate segmentation for cardiac CTA"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Friseeb"}]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+  "matplotlib>=3.8,<4",
+  "nibabel>=5.2,<6",
+  "numpy>=1.26,<2",
+  "scipy>=1.11,<2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9", "ruff>=0.6"]
+
+[project.scripts]
+ms-septum = "cta_membranous_septum.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cta_membranous_septum"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"

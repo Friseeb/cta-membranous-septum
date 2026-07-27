@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the repository."
+title: "CTA Membranous Septum"
+type: software
+authors:
+  - family-names: "Friseeb"
+version: 0.1.0
+date-released: 2026-07-27
+license: MIT
+repository-code: "https://github.com/Friseeb/cta-membranous-septum"
+abstract: >-
+  Research software for generating a continuous NCC-to-LV-myocardium
+  membranous-septum candidate from cardiac CTA segmentations.

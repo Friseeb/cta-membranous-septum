@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+
+# Medical images and generated case-level artifacts must remain local.
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.mhd
+*.dcm
+*.mrk.json
+*.mrb
+outputs/
+data/
+cases/
+
+.DS_Store
